@@ -1,0 +1,250 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.640
+Gadis: Halo, selamat datang! Di video ini kita akan menyiapkan UAS Layanan Sistem dan Teknologi Informasi, fokusnya service engineering.
+
+00:00:11.960 --> 00:00:19.784
+Ardi: Dan caranya praktis banget ya. Kita pakai lima soal UAS tahun lalu sebagai patokan, lalu kita bedah satu per satu.
+
+00:00:20.104 --> 00:00:33.808
+Gadis: Betul. Targetnya, setelah sekitar tujuh belas menit, kamu tahu apa yang ditanya, kerangka jawabannya, dan contoh dari tugas besar ProofSkill yang bisa langsung ditulis.
+
+00:00:34.408 --> 00:00:42.544
+Ardi: Oke, sebelum masuk, polanya dulu. Soalnya ada lima, waktunya seratus menit, tulis tangan.
+
+00:00:42.864 --> 00:00:58.248
+Gadis: Dua soal pertama itu teori: apa itu service engineering, dan kaitannya dengan analisis dan desain berorientasi layanan. Tiga soal berikutnya tentang tugas besar, dan semuanya berantai.
+
+00:00:58.568 --> 00:01:04.664
+Ardi: Berantai maksudnya, soal empat bilang berdasarkan soal sebelumnya, soal lima juga begitu ya?
+
+00:01:04.984 --> 00:01:21.448
+Gadis: Iya. Jadi tipsnya, pakai satu contoh yang sama dari soal tiga sampai lima. Untuk ProofSkill, contoh terbaiknya adalah alur verifikasi kredensial. Nanti kamu lihat kenapa.
+
+00:01:22.048 --> 00:01:35.272
+Gadis: Soal pertama. Jelaskan service engineering secara singkat, jelas, dan lengkap, termasuk aktivitas, tools, dan artefak dari tiap tahapnya.
+
+00:01:35.592 --> 00:01:43.656
+Ardi: Kata kuncinya tiga ya: aktivitas, tools, artefak. Kalau satu hilang, nilainya bolong.
+
+00:01:44.256 --> 00:01:55.992
+Gadis: Mulai dari definisi. Service engineering itu pendekatan sistematis untuk merancang, membangun, dan menjalankan sistem layanan bisnis.
+
+00:01:56.312 --> 00:01:59.264
+Ardi: Bedanya dengan software engineering apa?
+
+00:01:59.584 --> 00:02:17.632
+Gadis: Software engineering targetnya sistem perangkat lunak. Service engineering targetnya layanan bisnis yang memberi nilai ke pelanggan. Dalam konteks e-service, layanan itu diwujudkan di lapisan TI sebagai web service yang bisa saling berinteraksi.
+
+00:02:17.952 --> 00:02:22.584
+Ardi: Terus kerangka yang dipakai di kelas itu Improved Service Engineering Framework.
+
+00:02:22.904 --> 00:02:35.096
+Gadis: Ya, dan pembedanya ada dua: dia menggabungkan alat analisis bisnis dengan metodologi SOA, dan alat untuk tiap aktivitas dipilih secara eksplisit.
+
+00:02:35.696 --> 00:02:43.808
+Ardi: Empat tahapnya. Aku suka hafal pakai jembatan: kenali, gambar, bangun, jalankan.
+
+00:02:44.128 --> 00:03:02.296
+Gadis: Pas banget. Identify itu mengenali layanan apa yang bernilai tinggi buat pelanggan. Aktivitasnya: analisis BMC, investigasi kebutuhan nyata, penilaian teknologi, lalu usulan inovasi layanan.
+
+00:03:02.616 --> 00:03:06.168
+Ardi: Design itu menggambar bagaimana layanan berjalan.
+
+00:03:06.488 --> 00:03:17.120
+Gadis: Urutannya: service blueprint dulu dari sudut pandang pelanggan, lalu BPMN untuk merinci proses, lalu desain arsitektur SOA.
+
+00:03:17.440 --> 00:03:23.560
+Ardi: Develop membangun layanannya sebagai software berbasis SOA, dan Deploy memindahkannya ke produksi.
+
+00:03:24.160 --> 00:03:32.464
+Gadis: Nah, ini tabel yang paling wajib. Kalau kamu cuma sempat hafal satu hal, hafal ini.
+
+00:03:32.784 --> 00:03:43.416
+Ardi: Identify: tools-nya true requirement lewat kuesioner, dan BMC. Artefaknya hasil kuesioner, As-Is BMC, To-Be BMC, dan business service catalog.
+
+00:03:43.736 --> 00:04:01.952
+Gadis: Design: tools-nya service blueprinting, BPMN, dan metode SOA seperti SOMA. Artefaknya service blueprint, business process diagram, diagram UML atau SoaML, dan IT service catalog.
+
+00:04:02.272 --> 00:04:10.168
+Ardi: Develop: platform SOA. Artefaknya implementasi layanan, hasil uji unit, uji sistem, dan UAT.
+
+00:04:10.488 --> 00:04:19.824
+Gadis: Deploy: SOA governance. Artefaknya SOA policy and standards, dan monitoring measures.
+
+00:04:20.424 --> 00:04:24.744
+Ardi: Untuk penutup jawaban soal satu, apa yang bikin nilainya naik?
+
+00:04:25.064 --> 00:04:44.984
+Gadis: Tunjukkan bahwa artefak satu tahap jadi masukan tahap berikutnya. To-Be BMC jadi dasar blueprint, blueprint dirinci jadi BPMN, BPMN diubah jadi layanan di SoaML, lalu diimplementasikan, diuji, dan dijalankan.
+
+00:04:45.304 --> 00:04:58.504
+Ardi: Plus satu kalimat tubes: dari To-Be BMC ProofSkill, ke BPMN T nol satu sampai T dua puluh delapan, ke SoaML delapan layanan dan sembilan kontrak, sampai prototipe yang lulus enam belas dari enam belas skenario uji.
+
+00:04:59.104 --> 00:05:08.080
+Gadis: Soal kedua. Apakah rekayasa layanan berkaitan dengan proses analisis dan desain berorientasi layanan?
+
+00:05:08.400 --> 00:05:14.088
+Ardi: Soalnya pendek, tapi jebakannya di situ. Jangan cuma jawab iya.
+
+00:05:14.688 --> 00:05:34.128
+Gadis: Jawabannya ya, dan tunjukkan posisinya. Service engineering itu kerangka besarnya, dari identifikasi sampai deployment. Analisis dan desain berorientasi layanan itu mesin di dalam tahap Design, tepatnya sub-tahap desain arsitektur SOA.
+
+00:05:34.448 --> 00:05:38.384
+Ardi: Ada kalimat di slide empat titik satu yang enak dikutip juga kan?
+
+00:05:38.704 --> 00:05:54.424
+Gadis: Ada. Slide itu bilang prinsip separation of concern, yaitu memecah masalah besar jadi masalah kecil, didasarkan pada prinsip service engineering. Itu bukti langsung keterkaitannya.
+
+00:05:55.024 --> 00:05:58.048
+Ardi: Lalu isi jawabannya langkah-langkahnya.
+
+00:05:58.368 --> 00:06:14.520
+Gadis: Ada lima. Pertama, dekomposisi fungsional: proses bisnis dipecah jadi granular action. Kedua, enkapsulasi: pilih logika mana yang layak dibungkus jadi layanan.
+
+00:06:14.840 --> 00:06:38.888
+Gadis: Ketiga, pisahkan logika agnostik, yang generik dan bisa dipakai ulang, dari yang non-agnostik, yang khusus untuk satu proses. Keempat, tentukan model layanannya. Kelima, komposisi: layanan dirangkai lagi untuk menjalankan proses, lalu dimodelkan dengan SoaML.
+
+00:06:39.208 --> 00:06:46.240
+Ardi: Dan ini nyambung juga ke SOMA di slide lima titik dua, yang fase identifikasinya punya domain decomposition.
+
+00:06:46.840 --> 00:06:54.832
+Gadis: Contoh tubesnya di sini. Dari BPMN To-Be, kami dapat delapan layanan.
+
+00:06:55.152 --> 00:07:04.968
+Ardi: Task service ada tiga: penerbitan kredensial, status atau pencabutan, dan verifikasi. Entity-nya satu, katalog skill.
+
+00:07:05.288 --> 00:07:20.984
+Gadis: Utility ada tiga: otorisasi penerbit, akses dan audit, dan adaptor registry blockchain. Lalu satu microservice: AI matching, yang bisa dimatikan tanpa mengganggu verifikasi.
+
+00:07:21.304 --> 00:07:30.568
+Ardi: Jadi kesimpulan soal dua: tanpa analisis dan desain berorientasi layanan, tahap Design tidak akan menghasilkan arsitektur yang siap dibangun di tahap Develop.
+
+00:07:31.168 --> 00:07:45.592
+Gadis: Masuk ke soal tubes. Soal tiga: apa masalah utamanya, bagaimana solusinya menyelesaikan masalah itu, dan bagaimana meyakinkan service provider dan service users.
+
+00:07:45.912 --> 00:07:51.720
+Ardi: Ini ada tiga pertanyaan dalam satu soal. Jawab ketiganya berurutan.
+
+00:07:52.320 --> 00:07:55.608
+Ardi: Masalah ProofSkill apa, singkatnya?
+
+00:07:55.928 --> 00:08:09.704
+Gadis: Sertifikat pelatihan nonformal, dari kampus dan komunitas, sulit dipercaya dan sulit dimanfaatkan. Sertifikatnya PDF yang dibagikan lewat surel atau drive.
+
+00:08:10.024 --> 00:08:34.744
+Gadis: Dirinci jadi tiga. P satu: verifikasi bergantung pada admin, karena PDF tidak punya kanal verifikasi bersama. P dua: skill di sertifikat sulit dibandingkan dengan kebutuhan posisi. P tiga: data menyebar tanpa kendali, dan pencabutan sertifikat dilakukan informal.
+
+00:08:35.344 --> 00:08:41.320
+Ardi: Lalu solusinya dipetakan satu-satu ke masalah. Ini paling rapi pakai tabel.
+
+00:08:41.640 --> 00:08:57.288
+Gadis: Untuk P satu: kredensial dicatat sebagai komitmen hash di registry blockchain bersama. Pemeriksa cukup buka tautan, sistem memeriksa tiga hal: integritas, penerbit, dan status.
+
+00:08:57.608 --> 00:09:09.800
+Ardi: Untuk P dua: skill diambil dari katalog baku, lalu AI membuat ringkasan kecocokan dengan posisi, berlabel rekomendasi, lengkap dengan alasannya. Keputusan tetap di manusia.
+
+00:09:10.120 --> 00:09:24.736
+Gadis: Untuk P tiga: peserta membagikan tautan berizin dengan cakupan dan masa berlaku. Kalau sertifikat dicabut, status di registry berubah, dan verifikasi berikutnya keluar REVOKED.
+
+00:09:25.336 --> 00:09:31.048
+Ardi: Bagian meyakinkan ini yang sering dijawab normatif. Gimana biar kuat?
+
+00:09:31.368 --> 00:09:53.880
+Gadis: Bedakan dua pihak, dan pakai angka. Service provider, yaitu penyelenggara pelatihan sebagai penerbit, ingin sertifikatnya dipercaya tanpa harus melayani konfirmasi. Buktinya: jalur verifikasi butuh nol langkah admin, dan pencabutan oleh penerbit lain ditolak oleh kontrak.
+
+00:09:54.200 --> 00:10:04.952
+Ardi: Untuk service users, pemeriksa dapat hasil dalam median nol koma empat empat satu detik, padahal targetnya di bawah lima detik. Peserta dijamin tidak ada data pribadi di blockchain.
+
+00:10:05.272 --> 00:10:25.576
+Gadis: Dan semua itu lulus enam belas dari enam belas skenario uji. Tapi tutup dengan jujur: datanya masih sintetis, jadi langkah meyakinkan berikutnya adalah UAT bersama satu penyelenggara pelatihan kampus. Dosen biasanya menghargai kejujuran seperti ini.
+
+00:10:26.176 --> 00:10:39.712
+Gadis: Soal empat. Bagaimana peningkatan nilai dilihat dari perubahan interaksi dengan user, apakah efisiensi di blueprint menandakan perubahan nilai, dan beri satu contoh improvement.
+
+00:10:40.032 --> 00:10:46.824
+Ardi: Bagian tengahnya itu pertanyaan kritis. Dosen pengin lihat kita mikir, bukan cuma bilang iya.
+
+00:10:47.424 --> 00:10:51.600
+Ardi: Mulai dari interaksi. Apa yang berubah?
+
+00:10:51.920 --> 00:11:08.600
+Gadis: Yang paling terasa adalah siapa berinteraksi dengan siapa. Dulu, pemeriksa harus berinteraksi dengan manusia, yaitu admin, lewat surel. Hasilnya tergantung kesediaan dan ketelitian admin.
+
+00:11:08.920 --> 00:11:26.560
+Gadis: Sekarang jadi layanan mandiri: pemeriksa berinteraksi dengan sistem lewat tautan. Peserta mengendalikan sendiri apa yang dibagikan. Dan peran admin bergeser, dari menjawab konfirmasi jadi mengotorisasi penerbitan.
+
+00:11:27.160 --> 00:11:32.128
+Ardi: Nah, jadi efisiensi itu otomatis berarti nilainya naik, nggak?
+
+00:11:32.448 --> 00:11:49.416
+Gadis: Jawabanku: efisiensi itu tanda, tapi belum cukup. Langkah yang lebih sedikit baru bernilai kalau apa yang diterima pengguna juga berubah. Di ProofSkill, efisiensinya disertai empat nilai baru.
+
+00:11:49.736 --> 00:11:59.840
+Ardi: Kepastian: status tidak bisa diubah sepihak, dan kalau isinya diubah, hasilnya TAMPERED. Kecepatan: hasil keluar sendiri tanpa admin.
+
+00:12:00.160 --> 00:12:13.288
+Gadis: Kendali data: peserta yang menentukan atribut dan masa berlaku tautan. Dan makna: pemeriksa dapat ringkasan kecocokan skill, bukan cuma status sah atau tidak.
+
+00:12:13.888 --> 00:12:17.896
+Ardi: Contohnya, ambil langkah verifikasi di blueprint.
+
+00:12:18.216 --> 00:12:33.024
+Gadis: Di As-Is, pada lapis customer action, pemeriksa membaca dokumen, lalu kalau ragu bertanya ke admin. Di backstage, admin mencari arsip dan mencocokkan nama atau nomor.
+
+00:12:33.344 --> 00:12:50.096
+Gadis: Di To-Be, customer action-nya cuma membuka tautan. Di backstage dan lapis support, sistem memvalidasi token, menghitung ulang hash, dan membaca registry blockchain. Hasil beralasan keluar sendiri.
+
+00:12:50.416 --> 00:12:56.968
+Ardi: Jadi admin hilang dari jalur verifikasi. Itu efisiensi yang benar-benar mengubah nilai.
+
+00:12:57.568 --> 00:13:09.928
+Gadis: Soal terakhir. Apa peran diagram SoaML dalam mewujudkan solusi bisnis menjadi prototipe, dan beri satu contoh inovasi dari diagram tubes.
+
+00:13:10.528 --> 00:13:13.456
+Ardi: Peran SoaML dalam satu kalimat?
+
+00:13:13.776 --> 00:13:28.824
+Gadis: Jembatan. Blueprint dan BPMN menjelaskan apa yang terjadi di proses, tapi belum bilang komponen apa yang harus dibangun. SoaML mengubah aktivitas jadi layanan yang konkret.
+
+00:13:29.144 --> 00:13:36.992
+Ardi: Lewat empat diagram: service interface, service participant, service contract, dan services architecture.
+
+00:13:37.312 --> 00:13:47.776
+Gadis: Di tubes, hasilnya delapan layanan, sembilan kontrak, dua puluh operasi, yang kemudian jadi empat belas endpoint API.
+
+00:13:48.376 --> 00:13:52.720
+Ardi: Dan kenapa ini membuktikan solusi bisnis benar-benar jadi prototipe?
+
+00:13:53.040 --> 00:14:17.280
+Gadis: Karena bisa dilacak. Contoh alur verifikasi: dari gap G nol satu dan nol dua, ke tujuan T nol satu dan T nol dua, ke requirement, ke tugas BPMN T sebelas sampai T tujuh belas, ke layanan verifikasi dan registry di SoaML, ke endpoint API nol enam, sampai skenario uji.
+
+00:14:17.600 --> 00:14:21.776
+Ardi: Jadi prototipe bukan kumpulan fitur yang muncul di tengah jalan.
+
+00:14:22.376 --> 00:14:35.096
+Gadis: Contoh inovasinya: verifikasi mandiri yang langsung disambung ringkasan kecocokan skill. Ini terlihat di koreografi kontrak S C tiga dan S C empat.
+
+00:14:35.416 --> 00:14:44.968
+Ardi: Alurnya: pemeriksa memanggil verify credential ke layanan verifikasi. Kalau hasilnya VALID, pemeriksa boleh minta match skills ke layanan AI.
+
+00:14:45.288 --> 00:15:10.152
+Gadis: Inovasinya ada di kontrak S C sembilan. Layanan AI mengambil hasil verifikasi langsung dari layanan verifikasi, bukan dari data yang dikirim ulang pemeriksa. Jadi AI selalu bekerja dari kredensial yang sudah terbukti asli. Kalau hasilnya bukan VALID, permintaannya ditolak dengan kode empat nol sembilan.
+
+00:15:10.472 --> 00:15:20.744
+Ardi: Artinya aturan bisnis, ringkasan hanya untuk kredensial yang lolos verifikasi, terkunci di level arsitektur. Itu kalimat penutup yang bagus buat soal lima.
+
+00:15:21.344 --> 00:15:27.128
+Ardi: Oke, kita rangkum. Pola jawaban yang bisa dipakai untuk soal apa pun?
+
+00:15:27.448 --> 00:15:48.976
+Gadis: Tiga bagian. Pembuka: definisi atau posisi, dan sebut empat tahap. Isi: untuk tiap poin, alat, artefak, lalu contoh tubes dengan angka. Penutup: keterkaitan antartahap, ditambah satu refleksi jujur.
+
+00:15:49.296 --> 00:16:05.040
+Ardi: Angka yang wajib diingat: T nol satu sampai T dua puluh delapan, delapan layanan, sembilan kontrak, dua puluh operasi, empat belas endpoint, enam belas dari enam belas skenario, nol koma empat empat satu detik, dan F satu AI sembilan puluh empat koma empat persen.
+
+00:16:05.360 --> 00:16:18.344
+Gadis: Sudah. Habis ini, coba tulis satu jawaban di kertas tanpa melihat, lalu bandingkan dengan jawaban model di halaman INFO. Semangat UAS-nya!
+
+00:16:18.664 --> 00:16:22.384
+Ardi: Semangat! Sampai jumpa.
